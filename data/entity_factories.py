@@ -12,7 +12,7 @@ player = Actor(
     name="Player",
     ai_cls=HostileEnemy,
     equipment=Equipment(),
-    fighter=Fighter(hp=25, base_defense=0, base_power=1),
+    fighter=Fighter(hp=18, base_defense=0, base_power=1),
     inventory=Inventory(capacity=26),
     level=Level(level_up_base=200),
 )

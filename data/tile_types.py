@@ -34,18 +34,23 @@ def new_tile(
 
 # SHROUD represents unexplored, unseen tiles
 SHROUD = np.array((ord(" "), (255, 255, 255), (0, 0, 0)), dtype=graphic_dt)
-
-down_stairs = new_tile(
-    walkable=True,
-    transparent=True,
-    dark=(ord(">"), (50, 50, 50), (0, 0, 0)),
-    light=(ord(">"), (100, 100, 100), (0, 0, 50)),
-)
 floor = new_tile(
     walkable=True,
     transparent=True,
     dark=(ord("."), (50, 50, 50), (0, 0, 0)),
     light=(ord("."), (100, 100, 100), (0, 0, 0)),
+)
+stairs_down = new_tile(
+    walkable=True,
+    transparent=True,
+    dark=(ord(">"), (50, 50, 50), (0, 0, 0)),
+    light=(ord(">"), (100, 100, 100), (0, 0, 0)),
+)
+stairs_up = new_tile(
+    walkable=True,
+    transparent=True,
+    dark=(ord("<"), (50, 50, 50), (0, 0, 0)),
+    light=(ord("<"), (100, 100, 100), (0, 0, 0)),
 )
 wall = new_tile(
     walkable=False,

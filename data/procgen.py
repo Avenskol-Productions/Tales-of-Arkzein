@@ -38,17 +38,16 @@ max_monsters_by_floor = [
 ]
 
 item_chances: Dict[int, List[Tuple[Entity, int]]] = {
-    0: [(entity_factories.Potion1, 100), (entity_factories.Potion2, 100)],
-    1: [(entity_factories.Armor1, 95), (entity_factories.Weapon1, 95)],
-    2: [(entity_factories.Armor2, 90), (entity_factories.Weapon2, 90)],
-    3: [(entity_factories.Armor3, 85), (entity_factories.Weapon3, 85)],
-    4: [(entity_factories.Armor4, 80), (entity_factories.Weapon4, 80)],
-    5: [(entity_factories.Potion3, 75), (entity_factories.Potion4, 75)],
-    6: [(entity_factories.Scroll1, 70), (entity_factories.Scroll2, 70), (entity_factories.Scroll3, 70)],
+    0: [(entity_factories.Potion1, 100), (entity_factories.Potion2, 100), (entity_factories.Armor1, 100), (entity_factories.Weapon1, 100)],
+    1: [(entity_factories.Armor2, 95), (entity_factories.Weapon2, 95)],
+    2: [(entity_factories.Armor3, 90), (entity_factories.Weapon3, 90)],
+    3: [(entity_factories.Armor4, 85), (entity_factories.Weapon4, 85)],
+    4: [(entity_factories.Potion3, 80), (entity_factories.Potion4, 80)],
+    5: [(entity_factories.Scroll1, 75), (entity_factories.Scroll2, 75), (entity_factories.Scroll3, 75)],
 }
 
 enemy_chances: Dict[int, List[Tuple[Entity, int]]] = {
-    0: [(entity_factories.mob1, 100), (entity_factories.mob2, 100), (entity_factories.mob3, 100), (entity_factories.mob4, 100)],
+    0: [(entity_factories.mob1, 100), (entity_factories.mob2, 100), (entity_factories.mob3, 100), (entity_factories.mob4, 100), (entity_factories.mob5, 100), (entity_factories.mob6, 100), (entity_factories.mob7, 100), (entity_factories.mob8, 100), (entity_factories.mob9, 100), (entity_factories.mob10, 100), (entity_factories.mob11, 100)],
 }
 
 def get_max_value_for_floor(

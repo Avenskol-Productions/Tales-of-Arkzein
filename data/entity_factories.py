@@ -12,50 +12,120 @@ player = Actor(
     name="Player",
     ai_cls=HostileEnemy,
     equipment=Equipment(),
-    fighter=Fighter(hp=18, base_defense=0, base_power=1),
+    fighter=Fighter(hp=18, base_defense=0, base_power=4),
     inventory=Inventory(capacity=26),
     level=Level(level_up_base=200),
 )
 # Mobs
 mob1 = Actor(
-    char="w",
+    char="e",
     color=(100, 100, 100),
-    name="Wolf",
+    name="Eagle",
     ai_cls=HostileEnemy,
     equipment=Equipment(),
-    fighter=Fighter(hp=25, base_defense=0, base_power=1),
+    fighter=Fighter(hp=6, base_defense=0, base_power=6),
     inventory=Inventory(capacity=0),
-    level=Level(xp_given=5),
+    level=Level(xp_given=40),
 )
 mob2 = Actor(
-    char="h",
+    char="r",
     color=(100, 75, 75),
-    name="Human",
+    name="Giant Rat",
     ai_cls=HostileEnemy,
     equipment=Equipment(),
-    fighter=Fighter(hp=50, base_defense=0, base_power=1),
+    fighter=Fighter(hp=8, base_defense=0, base_power=6),
     inventory=Inventory(capacity=0),
-    level=Level(xp_given=10),
+    level=Level(xp_given=40),
 )
 mob3 = Actor(
-    char="B",
-    color=(100, 75, 75),
-    name="Beastman",
+    char="s",
+    color=(100, 100, 100),
+    name="Skeleton Guard",
     ai_cls=HostileEnemy,
     equipment=Equipment(),
-    fighter=Fighter(hp=75, base_defense=0, base_power=1),
+    fighter=Fighter(hp=4, base_defense=0, base_power=6),
     inventory=Inventory(capacity=0),
-    level=Level(xp_given=15),
+    level=Level(xp_given=40),
 )
 mob4 = Actor(
-    char="T",
+    char="d",
     color=(100, 75, 75),
-    name="Troll",
+    name="Guard Dog",
     ai_cls=HostileEnemy,
     equipment=Equipment(),
-    fighter=Fighter(hp=100, base_defense=0, base_power=1),
+    fighter=Fighter(hp=8, base_defense=0, base_power=4),
     inventory=Inventory(capacity=0),
-    level=Level(xp_given=20),
+    level=Level(xp_given=40),
+)
+mob5 = Actor(
+    char="g",
+    color=(0, 100, 0),
+    name="Goblin Warrior",
+    ai_cls=HostileEnemy,
+    equipment=Equipment(),
+    fighter=Fighter(hp=6, base_defense=0, base_power=6),
+    inventory=Inventory(capacity=0),
+    level=Level(xp_given=40),
+)
+mob6 = Actor(
+    char="k",
+    color=(100, 75, 75),
+    name="Kobold Warrior",
+    ai_cls=HostileEnemy,
+    equipment=Equipment(),
+    fighter=Fighter(hp=7, base_defense=0, base_power=6),
+    inventory=Inventory(capacity=0),
+    level=Level(xp_given=40),
+)
+mob7 = Actor(
+    char="v",
+    color=(75, 100, 75),
+    name="Viper",
+    ai_cls=HostileEnemy,
+    equipment=Equipment(),
+    fighter=Fighter(hp=8, base_defense=0, base_power=8),
+    inventory=Inventory(capacity=0),
+    level=Level(xp_given=40),
+)
+mob8 = Actor(
+    char="z",
+    color=(75, 100, 75),
+    name="Zombie Shambler",
+    ai_cls=HostileEnemy,
+    equipment=Equipment(),
+    fighter=Fighter(hp=20, base_defense=0, base_power=8),
+    inventory=Inventory(capacity=0),
+    level=Level(xp_given=40),
+)
+mob9 = Actor(
+    char="b",
+    color=(100, 100, 75),
+    name="Flash Beetle",
+    ai_cls=HostileEnemy,
+    equipment=Equipment(),
+    fighter=Fighter(hp=6, base_defense=0, base_power=4),
+    inventory=Inventory(capacity=0),
+    level=Level(xp_given=40),
+)
+mob10 = Actor(
+    char="c",
+    color=(75, 100, 75),
+    name="Giant Centipede",
+    ai_cls=HostileEnemy,
+    equipment=Equipment(),
+    fighter=Fighter(hp=6, base_defense=0, base_power=4),
+    inventory=Inventory(capacity=0),
+    level=Level(xp_given=40),
+)
+mob11 = Actor(
+    char="h",
+    color=(75, 100, 75),
+    name="Crawling Hand",
+    ai_cls=HostileEnemy,
+    equipment=Equipment(),
+    fighter=Fighter(hp=8, base_defense=0, base_power=4),
+    inventory=Inventory(capacity=0),
+    level=Level(xp_given=40),
 )
 #Items
 ##Armor
